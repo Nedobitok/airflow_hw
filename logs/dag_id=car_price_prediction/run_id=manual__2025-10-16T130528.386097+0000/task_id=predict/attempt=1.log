@@ -1,8 +1,0 @@
-{"timestamp":"2025-10-16T13:06:40.593125","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
-{"timestamp":"2025-10-16T13:06:40.595470","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
-{"timestamp":"2025-10-16T13:06:43.912861Z","level":"info","event":"Используемый путь: /opt/airflow","chan":"stdout","logger":"task"}
-{"timestamp":"2025-10-16T13:06:43.996927","level":"info","event":"Loaded model from /opt/airflow/data/models/cars_pipe_202510161306.pkl","logger":"root"}
-{"timestamp":"2025-10-16T13:06:44.032503","level":"info","event":"Loaded 5 JSON files from /opt/airflow/data/test","logger":"root"}
-{"timestamp":"2025-10-16T13:06:44.113402","level":"info","event":"Made predictions for 5 objects","logger":"root"}
-{"timestamp":"2025-10-16T13:06:44.135376","level":"info","event":"Predictions saved to /opt/airflow/data/predictions/predictions_202510161306.csv","logger":"root"}
-{"timestamp":"2025-10-16T13:06:44.136190","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

@@ -1,1 +1,4 @@
-data
+airflow-env/
+data/
+logs/
+versions/

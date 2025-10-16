@@ -1,0 +1,903 @@
+{"timestamp":"2025-10-03T07:57:13.625623","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T07:57:16.525884","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T07:57:16.526046","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T07:57:47.352186","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T07:57:50.684598","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T07:57:50.684741","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T07:58:21.626740","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T07:58:22.261940","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T07:58:22.262106","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T07:58:52.528667","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T07:58:53.373105","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T07:58:53.373318","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T07:59:23.764498","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T07:59:24.424997","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T07:59:24.425183","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T07:59:54.668728","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T07:59:55.420941","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T07:59:55.421089","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:00:25.523921","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:00:26.189323","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:00:26.189464","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:00:56.278518","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:00:56.943012","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:00:56.943158","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:04:20.977989","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:04:31.396741","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:04:31.396924","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:05:02.774494","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:05:03.660718","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:05:03.660910","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:05:39.036411","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:05:41.088623","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:05:41.088752","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:06:11.211328","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:06:11.824927","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:06:11.825105","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:06:42.377770","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:06:43.232461","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:06:43.232584","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:07:13.383441","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:07:14.089722","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:07:14.089874","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:07:44.529829","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:07:45.227246","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:07:45.227376","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:08:16.147983","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:08:16.999204","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:08:16.999605","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:08:47.547737","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:08:55.533330","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:08:55.533577","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:09:25.807588","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:09:27.041970","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:09:27.042134","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:09:57.361342","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:09:58.399253","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:09:58.399390","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:10:28.707910","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:10:29.655448","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:10:29.655573","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:10:59.878745","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:11:01.158818","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:11:01.158980","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:11:31.828213","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:11:32.782702","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:11:32.782847","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:12:03.142497","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:12:03.844662","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:12:03.844807","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:12:34.362316","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:12:35.027635","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:12:35.027883","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:13:05.624670","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:13:06.306749","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:13:06.306900","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:13:36.406203","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:13:37.055522","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:13:37.055659","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:14:07.182805","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:14:07.857813","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:14:07.857968","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:14:38.122898","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:14:38.857242","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:14:38.857396","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:15:09.005119","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:15:09.613137","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:15:09.613269","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:15:40.308129","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:15:40.951458","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:15:40.951589","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:16:11.200926","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:16:11.808634","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:16:11.808761","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:16:42.588488","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:16:43.216110","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:16:43.216243","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:17:14.073582","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:17:14.981427","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:17:14.981571","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:17:45.437710","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:17:46.317749","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:17:46.317895","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:18:16.855315","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:18:17.739900","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:18:17.740029","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:18:47.982929","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:18:49.055805","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:18:49.055958","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:19:19.490285","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:19:20.686880","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:19:20.687040","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:19:50.868245","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:19:51.851570","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:19:51.851707","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:20:22.114865","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:20:22.983015","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:20:22.983165","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:20:53.296116","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:20:54.896871","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:20:54.896993","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:21:25.007207","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:21:25.615474","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:21:25.615611","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:21:56.145034","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:21:56.726366","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:21:56.726499","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:22:27.298860","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:22:27.904674","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:22:27.904810","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:22:58.161584","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:22:58.744530","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:22:58.744663","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:23:29.138071","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:23:29.725134","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:23:29.725262","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:24:00.714530","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:24:01.324778","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:24:01.325063","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:24:31.969251","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:24:32.586390","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:24:32.586518","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:25:03.508621","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:25:04.157064","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:25:04.157222","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:25:34.393032","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:25:34.990814","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:25:34.990994","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:26:05.440053","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:26:06.035210","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:26:06.035366","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:26:36.852436","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:26:37.797466","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:26:37.797598","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:27:08.467120","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:27:09.365269","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:27:09.365417","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:27:39.944758","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:27:40.816461","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:27:40.816587","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:28:11.115743","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:28:11.994064","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:28:11.994205","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:28:42.310099","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:28:43.194693","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:28:43.194823","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:29:13.874474","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:29:14.767157","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:29:14.767289","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:29:45.271223","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:29:46.605793","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:29:46.606867","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:30:17.433295","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:30:18.071905","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:30:18.072044","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:30:48.383255","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:30:48.980038","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:30:48.980175","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:31:19.211707","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:31:19.881458","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:31:19.881609","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:31:50.254015","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:31:50.906261","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:31:50.906399","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:32:21.308232","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:32:22.008931","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:32:22.009093","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:32:52.156283","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:32:52.873777","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:32:52.873922","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:33:23.023625","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:33:23.650928","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:33:23.651069","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:33:54.584194","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:33:55.171652","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:33:55.171782","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:34:25.283175","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:34:25.975316","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:34:25.975455","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:34:56.064958","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:34:57.180733","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:34:57.180959","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:35:28.128665","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:35:29.076508","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:35:29.076672","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T08:36:00.158267","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T08:36:01.128732","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T08:36:01.128871","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T09:21:59.057689","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T09:22:00.502647","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T09:22:00.502786","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T09:22:30.761944","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T09:22:31.826504","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T09:22:31.826628","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T09:23:06.286520","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T09:23:19.776767","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T09:23:19.776971","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T09:23:50.890703","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T09:23:51.938815","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T09:23:51.938945","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T09:24:22.408560","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T09:24:23.280805","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T09:24:23.280995","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T09:24:54.212238","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T09:24:54.864853","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T09:24:54.864996","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:19:49.346583","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:20:21.037825","level":"error","event":"Process timed out, PID: 4905","logger":"airflow.utils.timeout.TimeoutPosix"}
+{"timestamp":"2025-10-03T10:20:21.133769","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag","error_detail":[{"exc_type":"AirflowTaskTimeout","exc_value":"DagBag import timeout for /opt/airflow/dags/hw_dag.py after 30.0s.\nPlease take a look at these docs to improve your DAG import time:\n* https://airflow.apache.org/docs/apache-airflow/3.0.6/best-practices.html#top-level-python-code\n* https://airflow.apache.org/docs/apache-airflow/3.0.6/best-practices.html#reducing-dag-complexity, PID: 4905","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":394,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":5,"name":"<module>"},{"filename":"/opt/airflow/airflow_hw/modules/pipeline.py","lineno":8,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/ensemble/__init__.py","lineno":6,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/ensemble/_bagging.py","lineno":17,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/tree/__init__.py","lineno":6,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/tree/_classes.py","lineno":40,"name":"<module>"},{"filename":"/opt/airflow/sklearn/tree/_criterion.pyx","lineno":1,"name":"init sklearn.tree._criterion"},{"filename":"/opt/airflow/sklearn/tree/_splitter.pyx","lineno":1,"name":"init sklearn.tree._splitter"},{"filename":"/opt/airflow/sklearn/tree/_tree.pyx","lineno":1,"name":"init sklearn.tree._tree"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/neighbors/__init__.py","lineno":17,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/neighbors/_lof.py","lineno":19,"name":"<module>"},{"filename":"<frozen abc>","lineno":106,"name":"__new__"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/utils/_metadata_requests.py","lineno":1412,"name":"__init_subclass__"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/utils/_metadata_requests.py","lineno":1478,"name":"_get_default_requests"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/utils/_metadata_requests.py","lineno":570,"name":"__init__"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/timeout.py","lineno":69,"name":"handle_timeout"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2025-10-03T10:20:59.883487","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:21:04.537744","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:21:04.537943","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:21:34.732398","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:21:35.443847","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:21:35.444010","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:22:05.540884","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:22:06.186383","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:22:06.186607","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:22:36.875720","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:22:37.540813","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:22:37.540956","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:23:07.678312","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:23:08.285755","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:23:08.285893","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:23:38.591115","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:23:39.303023","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:23:39.303133","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:24:09.589793","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:24:10.257793","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:24:10.257990","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:24:40.525657","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:24:41.143732","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:24:41.143872","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:25:12.032200","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:25:13.516758","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:25:13.516976","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:25:44.213793","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:25:45.316189","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:25:45.316348","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:26:15.699566","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:26:17.334649","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:26:17.334796","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:26:47.899242","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:26:48.925488","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:26:48.925607","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:27:19.102271","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:27:20.064737","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:27:20.064940","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:27:50.464576","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:27:51.425804","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:27:51.425965","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:28:21.712918","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:28:22.713548","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:28:22.713720","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:28:52.975781","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:28:53.683922","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:28:53.684059","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:29:23.997544","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:29:24.735870","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:29:24.736015","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:29:55.208622","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:29:55.867231","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:29:55.867360","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:30:26.673859","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:30:27.351834","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:30:27.351963","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:30:58.280216","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:30:58.924522","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:30:58.924678","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:31:29.503115","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:31:30.235697","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:31:30.235837","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:32:00.363341","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:32:01.028403","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:32:01.028537","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:32:31.240295","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:32:31.843725","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:32:31.843911","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:33:01.926121","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:33:02.533043","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:33:02.533178","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:33:32.654576","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:33:33.314276","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:33:33.314447","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:34:04.175394","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:34:05.104321","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:34:05.104454","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:34:35.727733","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:34:36.831900","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:34:36.832030","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:35:07.266616","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:35:08.218132","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:35:08.218271","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:35:38.795695","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:35:39.697450","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:35:39.697600","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:36:10.688687","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:36:11.735663","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:36:11.735791","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:36:41.959570","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:36:43.028196","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:36:43.028349","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:37:13.242303","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:37:14.236785","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:37:14.236983","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:37:44.509058","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:37:45.457003","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:37:45.457174","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:38:16.295958","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:38:16.925529","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:38:16.925663","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:38:47.075258","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:38:47.723904","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:38:47.724036","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:39:17.857023","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:39:18.485848","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:39:18.485996","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:39:49.479234","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:39:50.086512","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:39:50.086643","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:40:20.910042","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:40:21.548419","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:40:21.548554","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:40:52.212290","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:40:52.905049","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:40:52.905225","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:41:23.950008","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:41:24.590100","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:41:24.590249","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:41:55.565118","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:41:56.254108","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:41:56.254266","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:42:27.722360","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:42:28.409114","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:42:28.409263","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:42:58.726961","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:42:59.391648","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:42:59.391926","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:43:29.520949","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:43:30.524519","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:43:30.524705","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:44:01.005355","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:44:02.032318","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:44:02.032477","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:44:32.661694","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:44:33.622301","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:44:33.622430","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:45:04.441692","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:45:05.416439","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:45:05.416567","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:45:36.136459","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:45:37.054735","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:45:37.054868","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:46:07.718778","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:46:08.675703","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:46:08.675813","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:46:38.870802","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:46:39.760901","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:46:39.761045","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:47:10.439198","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:47:11.412020","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:47:11.412154","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:47:41.580312","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:47:42.277283","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:47:42.277427","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:48:12.798995","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:48:13.481423","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:48:13.481531","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:48:44.015541","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:48:44.867469","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:48:44.867604","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:49:15.695575","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:49:16.439673","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:49:16.439806","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:49:46.590453","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:49:47.257997","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:49:47.258126","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:50:17.451180","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:50:18.112104","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:50:18.112239","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:50:48.514618","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:50:49.214946","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:50:49.215054","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:51:19.570605","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:51:20.227361","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:51:20.227513","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:51:50.459378","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:51:51.142066","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:51:51.142225","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:52:21.986556","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:52:22.601807","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:52:22.601976","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T10:52:53.360717","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T10:52:54.289133","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T10:52:54.289274","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:00:21.707600","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:00:45.001651","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:00:45.001798","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:01:15.605391","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:01:16.570111","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:01:16.570226","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:01:47.149921","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:01:48.098978","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:01:48.099089","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:02:18.693429","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:02:19.699473","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:02:19.699586","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:02:49.872647","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:02:50.828139","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:02:50.828252","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:03:21.014549","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:03:21.996927","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:03:21.997038","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:03:52.361555","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:03:53.055475","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:03:53.055603","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:04:23.559476","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:04:24.252473","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:04:24.252587","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:04:54.922147","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:04:55.595882","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:04:55.596015","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:05:25.756027","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:05:26.538054","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:05:26.538234","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:05:57.095684","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:05:57.875648","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:05:57.875818","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:06:28.286802","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:06:28.949969","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:06:28.950080","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:06:59.061326","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:06:59.677420","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:06:59.677524","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:07:30.005511","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:07:30.645459","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:07:30.645563","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:08:01.050136","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:08:01.690266","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:08:01.690395","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:08:32.348962","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:08:32.975384","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:08:32.975513","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:09:03.858171","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:09:04.791763","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:09:04.791909","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:09:35.441280","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:09:36.329621","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:09:36.329759","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:10:07.300902","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:10:08.194486","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:10:08.194637","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:10:39.013958","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:10:39.900505","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:10:39.900658","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:11:10.645955","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:11:11.538136","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:11:11.538274","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:11:42.037196","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:11:42.948305","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:11:42.948471","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:12:13.387669","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:12:14.890287","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:12:14.890442","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:12:45.706783","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:12:46.453524","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:12:46.453666","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:13:16.929051","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:13:17.522688","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:13:17.522811","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:13:48.466204","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:13:49.170073","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:13:49.170216","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:14:20.000797","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:14:20.593756","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:14:20.593939","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:14:51.189498","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:14:51.800043","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:14:51.800179","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:15:21.926617","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:15:22.534391","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:15:22.534524","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:15:53.113131","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:15:53.712119","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:15:53.712269","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:16:24.438987","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:16:25.090269","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:16:25.090426","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:16:55.728530","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:16:56.610658","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:16:56.610793","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:17:27.157674","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:17:27.748018","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:17:27.748153","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:17:58.382648","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:17:59.335716","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:17:59.335860","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:18:29.908826","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:18:31.170650","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:18:31.170808","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:19:01.722678","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:19:02.907833","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:19:02.907966","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:19:33.484440","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:19:34.417152","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:19:34.417299","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:20:05.268728","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:20:06.219918","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:20:06.220068","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:20:37.174537","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:20:38.154493","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:20:38.154599","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T11:59:10.459453","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T11:59:12.954893","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T11:59:12.955062","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:00:04.481746","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:00:05.225750","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:00:05.225908","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:00:35.505080","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:00:36.175587","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:00:36.175725","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:01:06.322176","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:01:06.940661","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:01:06.940765","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:01:37.832910","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:01:38.771352","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:01:38.771497","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:02:08.926737","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:02:09.585987","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:02:09.586125","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:02:40.518695","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:02:41.200129","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:02:41.200300","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:03:11.297321","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:03:11.997248","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:03:11.997429","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:03:42.689056","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:03:43.355070","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:03:43.355253","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:04:13.646734","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:04:14.273813","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:04:14.273944","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:04:44.905567","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:04:45.516848","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:04:45.516990","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:05:16.564843","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:05:17.570581","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:05:17.570763","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:05:47.819865","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:05:48.758513","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:05:48.758660","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:06:19.255510","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:06:20.111972","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:06:20.112095","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:06:50.781959","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:06:51.753334","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:06:51.753480","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:07:21.948424","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:07:22.890581","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:07:22.890756","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:07:53.838440","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:07:54.918828","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:07:54.918993","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:08:25.558595","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:08:26.522636","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:08:26.522781","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:08:57.191243","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:08:58.125640","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:08:58.125788","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:09:28.474222","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:09:29.075300","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:09:29.075425","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:09:59.331898","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:10:00.050982","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:10:00.051165","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:10:30.706127","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:10:31.320113","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:10:31.320272","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:11:01.546761","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:11:02.157659","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:11:02.157817","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:11:33.020937","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:11:33.644993","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:11:33.645147","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:12:04.639180","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:12:05.336078","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:12:05.336216","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:12:36.116206","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:12:36.758985","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:12:36.759152","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:13:07.714336","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:13:08.351349","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:13:08.351485","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:13:39.059008","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:13:39.809433","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:13:39.809639","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:14:10.317341","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:14:11.100504","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:14:11.100672","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:14:41.570215","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:14:42.357836","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:14:42.357988","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:15:12.829538","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:15:13.749608","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:15:13.749758","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:15:44.242956","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:15:45.180344","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:15:45.180482","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:16:16.162901","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:16:17.092750","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:16:17.092898","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:16:47.729746","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:16:48.646535","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:16:48.646691","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:17:19.059023","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:17:19.997537","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:17:19.997669","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:17:50.512819","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:17:51.630573","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:17:51.630698","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:18:21.763344","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:18:22.737148","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:18:22.737281","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:18:52.891510","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:18:53.594655","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:18:53.594775","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:19:24.106460","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:19:24.765209","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:19:24.765349","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:19:54.908608","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:19:55.619779","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:19:55.619909","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:20:26.170512","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:20:26.861406","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:20:26.861591","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:20:56.996383","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:20:57.699750","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:20:57.699897","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:21:28.656292","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:21:29.559248","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:21:29.559383","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:22:00.300915","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:22:01.012330","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:22:01.012590","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:22:31.294849","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:22:31.965280","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:22:31.965431","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:23:02.203239","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:23:02.877390","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:23:02.877511","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:23:33.306536","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:23:34.019565","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:23:34.019683","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:24:04.348941","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:24:05.399991","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:24:05.400111","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:24:35.582164","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:24:36.655684","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:24:36.655855","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:25:07.277400","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:25:08.395155","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:25:08.395350","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:25:38.970601","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:25:39.937747","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:25:39.937903","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:26:10.644684","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:26:11.609101","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:26:11.609243","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:26:42.301416","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:26:43.248946","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:26:43.249104","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:27:14.092544","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:27:15.068941","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:27:15.069087","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:27:45.773495","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:27:46.724248","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:27:46.724382","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:28:17.016341","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:28:17.691714","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:28:17.691854","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:28:48.241900","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:28:48.955872","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:28:48.956038","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:29:19.528726","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:29:20.182148","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:29:20.182297","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:29:50.793926","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:29:51.419637","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:29:51.419775","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:30:22.197163","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:30:22.811924","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:30:22.812060","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:30:53.352483","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:30:53.984392","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:30:53.984531","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:31:24.662676","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:31:25.308667","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:31:25.308803","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:31:56.144889","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:31:56.795159","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:31:56.795295","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:32:27.755755","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:32:28.384754","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:32:28.384895","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:32:59.113113","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:32:59.832960","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:32:59.833114","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:33:29.964902","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:33:30.984560","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:33:30.984703","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:34:01.618118","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:34:02.577654","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:34:02.577764","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:34:33.037035","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:34:33.951622","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:34:33.951766","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:35:04.250616","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:35:05.179397","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:35:05.179530","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:35:35.955889","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:35:36.957763","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:35:36.957913","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:36:07.112825","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:36:08.082170","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:36:08.082338","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:36:38.867220","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:36:40.021619","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:36:40.021735","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:37:10.421551","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:37:11.677733","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:37:11.677882","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:37:42.659252","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:37:43.369440","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:37:43.369567","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:38:13.873049","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:38:14.630003","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:38:14.630119","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:38:44.947396","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:38:45.610119","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:38:45.610252","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:39:15.803245","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:39:16.550752","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:39:16.550900","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:39:47.119770","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:39:47.761064","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:39:47.761204","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:40:18.311059","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:40:19.040636","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:40:19.040930","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:40:49.497104","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:40:50.165657","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:40:50.165788","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:41:21.110253","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:41:21.840623","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:41:21.840736","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:41:52.290095","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:41:52.923812","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:41:52.923961","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:42:23.227559","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:42:23.941069","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:42:23.941184","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:42:54.596657","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:42:55.240469","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:42:55.240600","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:43:26.171442","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:43:27.182079","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:43:27.182199","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:43:57.595243","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:43:58.823941","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:43:58.824065","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:44:29.442881","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:44:30.459661","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:44:30.459830","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:45:01.018848","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:45:02.105292","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:45:02.105431","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:45:32.631555","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:45:33.676427","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:45:33.676575","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:46:04.225123","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:46:05.172142","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:46:05.172281","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:46:35.448583","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:46:36.078388","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:46:36.078520","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:47:06.634367","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:47:07.248523","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:47:07.248655","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:47:38.141130","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:47:38.866274","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:47:38.866433","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:48:09.491074","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:48:10.161791","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:48:10.161928","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:48:40.917508","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:48:41.600165","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:48:41.600308","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:49:12.448782","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:49:13.105831","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:49:13.105988","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:49:43.830641","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:49:44.525294","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:49:44.525442","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:50:15.306222","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:50:16.064110","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:50:16.064275","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:50:46.675235","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:50:47.296840","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:50:47.297003","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:51:17.974156","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:51:18.621016","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:51:18.621163","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:51:49.455497","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:51:50.087267","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:51:50.087420","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:52:20.751088","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:52:21.892725","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:52:21.892861","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:52:52.334681","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:52:53.300098","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:52:53.300222","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:53:23.882812","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:53:24.851676","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:53:24.851791","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:53:55.310176","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:53:56.444523","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:53:56.444657","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:54:27.114393","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:54:28.097019","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:54:28.097161","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:54:58.875180","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:54:59.915221","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:54:59.915331","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:55:30.249444","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:55:31.256997","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:55:31.257112","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:56:01.380719","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:56:02.034470","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:56:02.034614","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:56:32.590285","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:56:33.222716","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:56:33.222861","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:57:03.786021","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:57:04.421893","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:57:04.422033","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:57:35.134093","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:57:35.765974","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:57:35.766122","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:58:06.389855","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:58:07.225378","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:58:07.225524","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:58:37.380204","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:58:38.190089","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:58:38.190235","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:59:08.400615","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:59:09.109034","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:59:09.109206","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T12:59:39.709276","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T12:59:40.466914","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T12:59:40.467042","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:00:11.024946","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:00:11.868161","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:00:11.868395","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:00:42.552642","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:00:43.312492","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:00:43.312630","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:01:14.248768","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:01:14.981229","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:01:14.981376","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:01:45.546660","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:01:46.712985","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:01:46.713215","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:02:17.317419","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:02:18.341502","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:02:18.341633","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:02:48.900231","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:02:49.984473","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:02:49.984622","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:03:20.409008","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:03:21.431717","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:03:21.431851","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
+{"timestamp":"2025-10-03T13:03:52.037358","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-03T13:03:53.042166","level":"info","event":"Текущая директория: /opt/airflow","logger":"root"}
+{"timestamp":"2025-10-03T13:03:53.042333","level":"info","event":"PROJECT_PATH: /opt","logger":"root"}
